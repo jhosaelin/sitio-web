@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link href="node_modules/bootstrap/dist/css/bootstrap.min.css" rel="stylesheet">
+  <title>Información de los cursos de Alemán</title>
+  <link rel="icon" href="img/descarga.jpeg">
+  <style>
+    /* Para pantallas muy pequeñas (menos de 400px) */
+    @media (max-width: 400px) {
+      .contenedor-contacto {
+        bottom: 10px;
+        right: 10px;
+      }
+
+      .icono-correo {
+        width: 40px;
+        height: 40px;
+      }
+
+      .boton-contacto {
+        padding: 10px 20px;
+        font-size: 12px;
+      }
+    }
+
+    /* Para pantallas pequeñas (menos de 600px) */
+    @media (max-width: 600px) {
+      .contenedor-contacto {
+        bottom: 10px;
+        right: 10px;
+      }
+
+      .icono-correo {
+        width: 45px;
+        height: 45px;
+      }
+
+      .boton-contacto {
+        padding: 11px 22px;
+        font-size: 13px;
+      }
+
+      #formularioContacto {
+        width: 95%;
+        max-width: 95%;
+        height: 90%;
+        max-height: 90%;
+        padding: 15px;
+      }
+    }
+
+    /* Para pantallas medianas (menos de 900px) */
+    @media (max-width: 900px) {
+      .contenedor-contacto {
+        bottom: 15px;
+        right: 15px;
+      }
+
+      .icono-correo {
+        width: 48px;
+        height: 48px;
+      }
+
+      .boton-contacto {
+        padding: 11px 22px;
+        font-size: 13px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+<!-- ENCABEZADO -->
+<nav class="navbar navbar-expand-lg" style="background-color: #00008b;">
+    <div class="container-fluid">
+        <img src="img/images.jpg" alt="Insignia Bolivian German" class="img-fluid" style="max-height: 75px; margin-left: 50px;">
+        <a class="navbar-brand" href="#" style="margin-left: 50px; font-size: 25px; color: white;">Instituto Bolivian English</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+    </div>
+</nav>
+<header class="text-white py-5 position-relative" style="background-color: #0000cd;">
+  <div class="container d-flex align-items-center justify-content-center">
+    <div class="text-decoration text-center">
+      <h1 class="display-4 mb-2">Información de los cursos de Alemán</h1>
+      <p class="lead">Aprende con nosotros</p>
+    </div>
+  </div>
+
+</header>
+
+<!-- PRESENTACIÓN -->
+<section class="container my-5">
+  <div class="row align-items-center">
+    <div class="col-md-6">
+      <h2>Acerca de Nuestros Cursos</h2>
+      <p>
+        Nuestros programas de alemán están diseñados para que cada estudiante logre una
+        comunicación fluida en contextos académicos, profesionales y sociales.
+        Utilizamos un enfoque comunicativo que integra práctica oral, comprensión auditiva,
+        gramática aplicada y vocabulario útil en situaciones reales.
+      </p>
+      <p>
+        Los cursos se actualizan constantemente, incorporando recursos digitales,
+        clases interactivas y docentes certificados que guían a los estudiantes
+        a lo largo de cada nivel.
+      </p>
+    </div>
+    <div class="col-md-6 text-center">
+      <img src="https://www.alpha-heidelberg.de/images/GRp2-TOJpf-600.jpeg" class="img-fluid rounded-3" alt="Cursos de Alemán">
+    </div>
+  </div>
+</section>
+
+<!-- NIVELES -->
+<section class="bg-light py-5">
+  <div class="container">
+    <h2 class="text-center mb-4">Niveles de Aprendizaje</h2>
+    <div class="row g-4">
+      <div class="col-md-4">
+        <div class="card h-100 shadow-sm">
+          <div class="card-body">
+            <h4 class="card-title">Nivel Básico (A1-A2)</h4>
+            <p class="card-text">
+              Ideal para principiantes. Se centra en vocabulario esencial,
+              expresiones cotidianas y comprensión de frases simples en alemán.
+            </p>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="card h-100 shadow-sm">
+          <div class="card-body">
+            <h4 class="card-title">Nivel Intermedio (B1-B2)</h4>
+            <p class="card-text">
+              Desarrolla habilidades para mantener conversaciones fluidas,
+              comprender textos complejos y redactar escritos formales en alemán.
+            </p>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="card h-100 shadow-sm">
+          <div class="card-body">
+            <h4 class="card-title">Nivel Avanzado (C1-C2)</h4>
+            <p class="card-text">
+              Perfecciona el idioma para presentaciones profesionales, debates,
+              redacción académica y preparación para certificaciones
+              internacionales (TestDaF, Goethe-Zertifikat).
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- MODALIDADES -->
+<section class="container my-5">
+  <h2 class="text-center mb-4">Modalidades de Estudio</h2>
+  <div class="row g-4">
+    <div class="col-md-4">
+      <div class="card h-100 border-0 shadow-sm">
+        <div class="card-body text-center">
+          <h5 class="card-title">Presencial</h5>
+          <p>Clases en nuestras instalaciones con grupos reducidos y práctica conversacional directa en alemán.</p>
+        </div>
+      </div>
+    </div>
+    <div class="col-md-4">
+      <div class="card h-100 border-0 shadow-sm">
+        <div class="card-body text-center">
+          <h5 class="card-title">Virtual en Vivo</h5>
+          <p>Lecciones online en tiempo real con interacción continua entre docentes y estudiantes.</p>
+        </div>
+      </div>
+    </div>
+    <div class="col-md-4">
+      <div class="card h-100 border-0 shadow-sm">
+        <div class="card-body text-center">
+          <h5 class="card-title">Híbrido</h5>
+          <p>Combina la comodidad de las clases en línea con sesiones presenciales de práctica intensiva.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- HORARIOS Y COSTOS -->
+<section class="bg-light py-5">
+  <div class="container">
+    <h2 class="text-center mb-4">Horarios y Precios</h2>
+    <div class="table-responsive">
+      <table class="table table-striped table-bordered align-middle">
+        <thead class="table-primary">
+          <tr>
+            <th>Programa</th>
+            <th>Duración</th>
+            <th>Horario</th>
+            <th>Precio</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Curso Regular</td>
+            <td>6 meses por nivel</td>
+            <td>Lunes a Viernes – Mañana o Tarde</td>
+            <td>Bs 800 / mes</td>
+          </tr>
+          <tr>
+            <td>Curso Intensivo</td>
+            <td>3 meses por nivel</td>
+            <td>Lunes a Sábado – Mañana o Noche</td>
+            <td>Bs 1,300 / mes</td>
+          </tr>
+          <tr>
+            <td>Conversación Avanzada</td>
+            <td>2 meses</td>
+            <td>Sábados – 9:00 a 12:00</td>
+            <td>Bs 600 / mes</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="text-center mt-3">
+      <small>**Precios referenciales. Consulta por descuentos para grupos o inscripciones anuales.**</small>
+    </p>
+  </div>
+</section>
+
+<!-- PIE DE PÁGINA -->
+<footer class="bg-dark text-white text-center py-4">
+  <p class="mb-1">&copy; 2025 Instituto Bolivian German. Todos los derechos reservados.</p>
+</footer>
+
+<!-- 🔵 Botón de atrás (abajo a la derecha) -->
+<a href="file:///F:/ofice2019/proyecto%206A/PROYECTO/index.html" 
+   class="btn btn-light rounded-pill px-3 shadow-sm"
+   style="position: fixed; bottom: 20px; right: 20px; z-index: 1000;">
+   Atrás
+</a>
+<!--Bootstrap JS-->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
